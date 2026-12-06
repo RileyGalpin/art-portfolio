@@ -1,7 +1,7 @@
 import { full } from '../data/artworks';
 
 // ---- EDIT ME: replace every [bracketed] placeholder. Empty lists/photos are hidden. ----
-const PORTRAIT = '';           // e.g. 'riley-portrait.jpg' (put the file in public/images, then run the compressor)
+const PORTRAIT = 'artistsPhoto.webp';           // e.g. 'riley-portrait.jpg' (put the file in public/images, then run the compressor)
 const STUDIO = [];             // e.g. ['studio1.jpg', 'studio2.jpg']
 const BIO = [
   "Riley Galpin is a mixed-media artist whose work explores the relationships between human presence, memory, and the passage of time. Working with acrylic and oil painting, embroidery, and occasionally beads, Riley combines traditional painting techniques with textile practices to add texture and symbolism. His current series, In Shadow, examines humanity's impact on the natural world, considering how human presence reshapes landscapes and alters the environments we inhabit. Through the interplay of paint, thread, and embellishment, the series reflects on the fleeting nature of human existence and the lasting marks we leave behind. Riley is based in Tallahassee, Florida, where he studies at Florida State University."
